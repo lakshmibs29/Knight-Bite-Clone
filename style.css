@@ -1,0 +1,544 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+nav {
+    background-color:rgba(0,0,0,0.3);
+    display: flex; /*It converts block elements to inline elements of a parent */
+    justify-content: space-between;/*it provides the space between the elements of the nav tag */
+    align-items: center ; /*all the elements inside the nav tag comes vertically centered */
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+}
+
+
+.navlinks ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem; /*1 rem=16px */
+    
+}
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+.header-home {
+    background: url(./Assests/Images/app-link-background.svg) no-repeat center/cover;
+    height:100vh; /*viewport height*/
+    color: aliceblue;
+    text-align: center;
+    align-content: center;
+    h1 {
+       font-size: 50px; /*4.5rem*/
+       margin-bottom: 2rem;
+    }
+    #ios-store {
+        height: 3.5rem;
+    }
+    .store-icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+    }
+
+}  
+/*home page features section code*/
+.features {
+    text-align: center;
+    min-height: 100vh;
+    align-content: center;
+    padding: 0 2rem;/*padding:topbottom to leftright*/
+    h1 {
+        font-size: 4.5rem;
+        margin-bottom: 4rem;
+    }
+    .Inner-Features{
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+        text-align: center;
+    } 
+}
+
+/*banner 1 */
+.banner1{
+    background :url(./Assests/Images/banner-1.webp) no-repeat center/cover;
+    min-height: 100vh;
+    text-align: center;
+    align-content: center;
+    h1 {
+        font-size:4.5rem;
+        color:white;
+    }
+}
+/*Banner 2 */
+.banner2{
+    background :url(./Assests/Images/banner-2.webp) no-repeat center/cover;
+    height: 100vh;
+    text-align: center;
+    align-content: center;
+    padding: 0 2rem;
+    h1 {
+        font-size:4.5rem;
+        color:white;
+        margin-bottom: 4 rem;
+    }
+    button {
+        background-color: transparent;
+        color: white;
+        border:2px solid white;
+        padding:1rem 2rem;
+        border-radius: 30px;
+    }
+}
+
+/*Footer - Home*/
+.footer-home {
+    height:100vh;
+    align-content: center;
+    h1{
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 3rem;
+    
+    }
+    .footer-main {
+        display: grid;
+        grid-template-columns: 1fr 1fr 2fr;
+        gap:3rem;
+        justify-content: center;
+        padding: 0 3rem;
+    
+    }
+    a {
+        color: black;
+    }
+    .social-icons ul {
+        display: flex;
+        list-style: none;
+        gap: 2rem;
+    }
+    h3{
+        margin-bottom: 2rem;
+    }
+    .send-mail input {
+        padding:1rem 2rem;
+        width:100%;
+        border-radius: 30px;
+        border: 1px solid grey;
+    }
+    .send-mail img {
+        height:3.4rem;
+        position: absolute;
+        right: 0px;
+    }
+    .send-mail{
+        background-color: white;
+        position: relative;
+        width: 60%;
+        padding: 1rem;
+
+    }
+    .footer-logos {
+        text-align: center;
+        margin: 1rem 0;
+    }
+    .footer-end {
+        text-align: center;
+        font-size: 13px;
+        color: aliceblue;
+        background:linear-gradient(to right,violet) hotpink;
+        padding: 1rem;
+
+    }
+}
+/*home page mobile responsive code*/
+@media(min-width:1px) and (max-width:576px) {
+    .logo img{
+        height:3rem;
+    }
+    nav{
+        flex-direction:column;
+        gap:2rem;
+        .navlinks a {
+            font-size: 1.5rem;
+        }
+    }
+    .features{
+        padding: 1rem;
+    }
+    .inner-Features{
+        flex-direction: column;
+    }
+}
+.footer-home{
+    .footer-main{
+        grid-template-columns:1fr; 
+        
+        h3{
+            font-size:2rem;
+        }
+        .send-mail{
+            width:100%;
+        }
+        }
+    }
+/*ABOUT PAGE*/
+/* ===== ABOUT SECTION ===== */
+
+.about-section {
+    padding: 6rem 4rem;   /* space inside section */
+}
+
+.about-container {
+    display: flex;               /* make 2 columns */
+    align-items: center;         /* vertically center */
+    justify-content: space-between;
+    gap: 4rem;                   /* space between text & image */
+}
+
+.about-text {
+    flex: 1;                     /* take equal width */
+}
+
+.about-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-text p {
+    font-size: 1.2rem;
+    line-height: 1.7;            /* space between lines */
+    color: #444;
+}
+
+.about-image {
+    flex: 1;                     /* equal width */
+}
+
+.about-image img {
+    width: 100%;                 /* responsive image */
+    border-radius: 10px;         /* smooth corners */
+}
+
+/*about page css*/
+.header-main{
+     background: url(./Assests/images_about/banner.webp) no-repeat center/cover;
+     height: 100vh;
+    text-align: center;
+    align-content: center;
+    padding: 0 2rem;
+     p{
+        text-align: left;
+        font-size: 3rem;
+        color: white;
+        width: 50%;
+     }
+}
+     .main-first{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 11rem;
+        p{
+        font-size: 1.5rem;
+        text-align: left;
+        }
+        
+        padding: 4rem 4rem;
+        .food_strip{
+            width: 24rem;
+        }
+    }
+   
+   .main-second{
+    width: 100%;
+    display: flex;
+    gap: 7rem;
+    justify-content: space-between;
+    text-align: center;
+    p{
+        font-size: 1.5rem;
+        text-align: left;
+    }
+    padding: 4rem 4rem;
+    .app-menu{
+        
+     width: 30rem;
+     height: 20rem;
+   }
+}
+.main-three{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    .burger{
+        width: 30rem;
+     height: 20rem;
+    }
+    gap: 8rem;
+    padding: 4rem 4rem;
+    p{
+        font-size: 1.5rem;
+        text-align: left;
+        align-items: center;
+        
+    }
+    
+} 
+.main-four{
+    width: 100%;
+    display: flex;
+    padding: 4rem 4rem;
+    gap: 25rem;
+     h1{
+        padding: 2rem 2rem;
+    }
+
+.logos-image ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem; 
+}
+.citynames ul{
+    list-style: none;
+}
+}
+.footerend{
+    text-align: center;
+    font-size: 13px;
+    color: white;
+    background:linear-gradient(to right,violet, hotpink);
+    padding: 1rem;
+}
+
+/*menu part*/
+.food{
+    background: url(./Assests/images_menu/banner.webp) no-repeat center/cover;
+    height: 100vh;
+    padding: 6rem 6rem;
+   
+
+    .bugersmain{
+        display: flex;
+        margin-top: -40px;
+        /*justify-content: space-between;*/
+        gap: 120px;
+        justify-content: center;
+        h1{
+            color: white;
+        }
+        margin-bottom: 3rem;
+        
+        butten{
+            flex: 1;
+            justify-content: center;
+        }
+        .butten{
+          margin-left: 65px;
+        }
+    }
+    .wrapdessert{
+        margin-top: 50px;
+        gap: 180px;
+        display: flex;
+        justify-content: center ;
+         h1{
+            color: white;
+        }
+        icons{
+       
+        justify-content: space-evenly;
+        flex: 1;
+        }
+        .butten{
+          margin-left: 30px;
+        }
+        .drinks{
+            margin-left: -40px;
+            margin-top: -30px;
+            .drinks1{
+                margin-top: -30px;
+            }
+        
+        }
+        .desserts1{
+            margin-left: 40px;
+            margin-top: 1%;
+        }
+       
+        
+    }
+}
+
+/*franchise*/
+
+.main-area{
+    background: url(./Assests/images_franchise/video-bg.png) no-repeat center/100% 150%;
+    min-height: 150vh;
+    display: flex;
+    justify-content: center;   
+    align-items: flex-start;       
+    text-align: center;
+    padding-top: 190px;
+    h1{
+        font-size: 4rem;
+        color: white;
+    }
+    h3{
+       color: white;
+        font-size: 1.5rem;
+        padding: 2rem 0;
+    }
+    .contens{
+        padding: 0.5rem 4rem;
+        margin-top: 50px;
+        background-color: red;
+        color: white;
+        font-size: 1.5rem;
+        border-radius: 30rem;
+    }
+   
+    .videos{
+        padding: 1rem 4rem;
+        margin-top: 30px;
+        border-radius: 30rem;
+        color: white;
+        background-color: transparent;
+    }
+}
+    .mission{  
+    align-items: flex-start;       
+    text-align: center;
+    margin-top: -250px;
+
+    .mission-one{
+        margin-top: 40px;
+        font-weight: normal;
+
+    }
+    .mission-two{
+        margin-top: 40px;
+        
+    }
+    h3{
+        font-weight: normal;
+    }
+    .horizantal{
+        border: none;
+        height: 3px;
+        background-color: rgb(229, 101, 229);
+       
+        width: 90%;
+        margin: 50px 60px;
+    }
+        
+    }
+    .benifits{
+        min-width: 100%;
+    h1{
+        text-align: center;
+        margin-bottom: 50px;
+    }
+    .low ul{
+        display: flex;
+        
+        list-style: none;
+        justify-content: space-evenly;
+        margin: 40px 50px;
+        gap: 40px;
+        text-align: center;
+        p{
+            font-size: 14px;
+            text-align: center;
+            
+        }
+        h4{
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+    }
+    .horizantal1{
+        border: none;
+        height: 3px;
+        background-color: rgb(229, 101, 229);
+       
+        width: 90%;
+        margin: 80px 50px;
+    }
+}
+.applys{
+    text-align: center;
+    margin-bottom: 40px;
+    h1{
+        margin-bottom: 20px;
+    }
+}
+.apply{
+    display: flex;
+    
+    .imgs{
+        width: 55rem;
+        height: 40rem;
+    }
+
+    .forms{
+        width: 90%;
+        background-color: rgb(226, 225, 225);
+        border-radius: 3rem;
+        input{
+            min-width: 70%;
+            margin: 20px 30px;
+            font-size: 15px;
+            border-radius: 30rem;
+            padding: 10px;
+        }
+        button{
+            padding: 0.4rem 1rem;
+            margin: 20px 80px;
+        background-color: red;
+        color: white;
+        font-size: 1rem;
+        border-radius: 30rem;
+            
+        }
+    }   
+    padding:0 10rem ;
+    margin-left: -4rem;
+}
+.horizantal2{
+            border: none;
+        height: 3px;
+        background-color: rgb(229, 101, 229);
+       
+        width: 90%;
+        margin: 80px 50px;
+
+        }
+
+        .fotter ul{
+            display: flex;
+             list-style: none;
+        justify-content: space-evenly;
+        margin: 40px 50px;
+        gap: 40px;
+        text-align: center;
+        .mails{
+            width: 4rem;
+        }
+        .pdf{
+            width: 3rem;
+            margin-top: -20px;
+        }
+        margin-bottom: 3rem;
+        }
+
+.footer-main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
